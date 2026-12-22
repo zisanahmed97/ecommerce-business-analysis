@@ -1,0 +1,30 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Raw datasets (keep large source data locally)
+data/raw/*
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Excel temporary files
+~$*.xlsx
+
+# IDE settings
+.vscode/
