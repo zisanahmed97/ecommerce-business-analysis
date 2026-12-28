@@ -1,0 +1,11 @@
+﻿Metric,Value
+Total Delivered Orders,96478.0
+Analyzed Delivered Orders,96470.0
+Average Delivery Time (Days),12.56
+Median Delivery Time (Days),10.22
+Early Deliveries,88644.0
+Late Deliveries,7826.0
+On-Time Deliveries,0.0
+Early Delivery Percentage,91.89
+Late Delivery Percentage,8.11
+On-Time Delivery Percentage,0.0

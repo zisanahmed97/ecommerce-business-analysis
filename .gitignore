@@ -1,21 +1,19 @@
+# Environment variables and secrets
+.env
+.env.*
 
-# Python cache
+# Python virtual environment
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# Virtual Environment
-venv/
-.env/
-.venv/
-
-# Environment variables and secrets
-.env
-
-# Raw datasets (keep large source data locally)
+# Raw datasets
 data/raw/*
+!data/raw/.gitkeep
+
+# Jupyter temporary files
+.ipynb_checkpoints/
 
 # Temporary files
 *.tmp
